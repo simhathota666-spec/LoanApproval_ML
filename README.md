@@ -1,0 +1,1 @@
+This is a Supervised Machine Learning model built on Loan Approval system.
